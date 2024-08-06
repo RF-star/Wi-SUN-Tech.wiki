@@ -17,3 +17,5 @@ Wi-SUN network topology
 * Interoperability: Based on the open standard IEEE 802.15.4, Wi-SUN supports data interoperability between end devices, enhancing overall network efficiency and application coverage.
 * Cost-Effectiveness: By integrating self-forming and adaptive frequency hopping technologies, Wi-SUN reduces overall costs, particularly suitable for in a wide range of IoT applications.
 * Wide Area Coverage: Using radio waves in the Sub-1GHz band (860MHz band, 920MHz band, and other bands below 1GHz), Wi-SUN offers longer reach and less radiofrequency interference with other electronic devices and obstacles. It is ideal for connecting utilities such as smart cities, smart homes, and energy management systems.
+
+Explore common [Wi-SUN Applications](https://www.rfstariot.com/blog/wi-sun-a-priority-for-large-scale-iot-wireless-communication-networks_b73) here!
