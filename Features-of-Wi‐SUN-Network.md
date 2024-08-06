@@ -1,7 +1,7 @@
-*** Low Latency and High Data Throughput**: Wi-SUN’s mesh topology, ensures a low-latency communication experience and supports high data throughput, catering to the demands of large-scale IoT deployments.
-*** Low Power Consumption**: Wi-SUN devices typically use battery power, significantly reducing energy consumption and extending device life.
-*** Ease of Deployment and Scalability**: Its straightforward network structure and support for self-forming networks make Wi-SUN an ideal choice for large-scale applications, with the flexibility to expand as the IoT ecosystem evolves.
-*** High Security**: Wi-SUN offers multiple layers of security mechanisms, such as advanced authentication, to ensure the safety of data transmission.
-*** Interoperability**: Based on the open standard IEEE 802.15.4, Wi-SUN supports data interoperability between end devices, enhancing overall network efficiency and application coverage.
-*** Cost-Effectiveness**: By integrating self-forming and adaptive frequency hopping technologies, Wi-SUN reduces overall costs, particularly suitable for in a wide range of IoT applications.
-*** Wide Area Coverage**: Using radio waves in the Sub-1GHz band (860MHz band, 920MHz band, and other bands below 1GHz), Wi-SUN offers longer reach and less radiofrequency interference with other electronic devices and obstacles. It is ideal for connecting utilities such as smart cities, smart homes, and energy management systems.
+* Low Latency and High Data Throughput: Wi-SUN’s mesh topology, ensures a low-latency communication experience and supports high data throughput, catering to the demands of large-scale IoT deployments.
+* Low Power Consumption: Wi-SUN devices typically use battery power, significantly reducing energy consumption and extending device life.
+* Ease of Deployment and Scalability: Its straightforward network structure and support for self-forming networks make Wi-SUN an ideal choice for large-scale applications, with the flexibility to expand as the IoT ecosystem evolves.
+* High Security: Wi-SUN offers multiple layers of security mechanisms, such as advanced authentication, to ensure the safety of data transmission.
+* Interoperability: Based on the open standard IEEE 802.15.4, Wi-SUN supports data interoperability between end devices, enhancing overall network efficiency and application coverage.
+* Cost-Effectiveness: By integrating self-forming and adaptive frequency hopping technologies, Wi-SUN reduces overall costs, particularly suitable for in a wide range of IoT applications.
+* Wide Area Coverage: Using radio waves in the Sub-1GHz band (860MHz band, 920MHz band, and other bands below 1GHz), Wi-SUN offers longer reach and less radiofrequency interference with other electronic devices and obstacles. It is ideal for connecting utilities such as smart cities, smart homes, and energy management systems.
